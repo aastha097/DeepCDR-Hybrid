@@ -60,7 +60,9 @@ Results:-
 <img width="404" height="317" alt="image" src="https://github.com/user-attachments/assets/9bbb6258-11dc-4761-beba-bbfb34da38fe" />
 
 <img width="647" height="405" alt="image" src="https://github.com/user-attachments/assets/f4e4ad8c-499d-4365-bf3d-8e79446b2a01" />
+
 Training and evaluation plots
+
 1. Training history
 
 MSE loss (left) and MAE (right) per epoch for training and validation data. Both curves fall and flatten, and the best checkpoint (validation loss 0.1786) comes from epoch 97.
