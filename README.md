@@ -60,6 +60,15 @@ Results:-
 <img width="404" height="317" alt="image" src="https://github.com/user-attachments/assets/9bbb6258-11dc-4761-beba-bbfb34da38fe" />
 
 <img width="647" height="405" alt="image" src="https://github.com/user-attachments/assets/f4e4ad8c-499d-4365-bf3d-8e79446b2a01" />
+<img width="4770" height="1470" alt="image" src="https://github.com/user-attachments/assets/41aafcc5-c491-4cc6-8aec-5d3adcabbf13" />
+<img width="5970" height="1770" alt="image" src="https://github.com/user-attachments/assets/61ddb35d-7569-4fd2-a56a-03a1c00c4a75" />
+<img width="5961" height="1770" alt="image" src="https://github.com/user-attachments/assets/e1bcd29d-1417-451f-be84-fcc717d8ec93" />
+<img width="5970" height="1770" alt="image" src="https://github.com/user-attachments/assets/cbd7ace7-f07b-4110-8ece-6cf1a6f5c5e7" />
+<img width="5970" height="1770" alt="image" src="https://github.com/user-attachments/assets/c2610e70-0757-47b4-82a6-204d571a9b1c" />
+
+
+
+
 
 ✔ 53.7% RMSE reduction vs DeepCDR
 ✔ Strong generalization (minimal train-test gap)
